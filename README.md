@@ -2,7 +2,8 @@
 
 Working on **LLM infrastructure**, **efficient inference**, and **agentic systems**.
 
-Undergraduate Information Management student at National Taiwan University.
+- AI Engineer Intern @ Kelly Chemical
+- Undergraduate Information Management student at National Taiwan University
 
 ## Selected work
 
